@@ -149,6 +149,9 @@ main{
     font-size: 22px;
     margin-left: 12px;
     margin-right: 12px;
+    
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
 }
 
 .Tab
