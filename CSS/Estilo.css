@@ -1,0 +1,422 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 250px;
+    width: 1366px;
+    background-color: rgb(103, 199, 235);
+    margin: 0 auto;
+}
+
+.Atlassian{
+    margin-left: 50px;
+    margin-top: 80px;
+    margin-right: 90px;
+}
+
+nav{
+   position: relative;
+}
+
+nav a:not(.Person){
+    background-color: rgb(75, 103, 175);
+    border: 2px solid rgb(138, 208, 233);
+    font-size: 20px;
+    padding: 20px 35px;
+    display: inline;
+    margin-right: 8px;
+    margin-left: 8px;
+    text-decoration: none;
+    color: aliceblue;
+    position: relative;
+    bottom: 20px;
+    transition: 0.3s;
+
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+nav a:not(.Person):hover{
+    background-color: rgb(99, 133, 217);
+    border: 5px solid rgb(187, 232, 248);
+}
+
+.Person img{
+    margin-top: 80px; 
+    margin-left: 50px;
+    transition: 0.3s;
+}
+
+.Person img:hover{
+    transform: scale(1.1); 
+    opacity: 0.8;
+}
+
+body{
+    margin: 0 auto;
+    background-color: rgb(213, 223, 255);
+}
+
+main{
+    background-color: rgb(213, 223, 255);
+}
+
+.Inicio p{
+    position: absolute;
+    top: 320px;      
+    left: 850px;     
+    width: 405px;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 72px;
+    text-align: center;
+    
+    color: whitesmoke;
+    -webkit-text-stroke: 0.3px blue;
+    font-family: "Grand Hotel", cursive;
+    font-weight: 550;
+   
+}
+
+.Inicio{
+    background: #402E7A;
+    background: linear-gradient(180deg, rgba(64, 46, 122, 1) 41%, rgba(70, 73, 153, 1) 78%);
+    height: 600px;
+    width: 1366px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.Auto{
+    width: 1366px;
+    height: 505px;
+    background: #ccf3ff;
+    background: linear-gradient(180deg, rgba(204, 243, 255, 1) 0%, rgba(66, 192, 234, 1) 31%);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.Card img{
+    transition: all 0.4s ease;
+}
+
+.Card:hover img{
+    filter: brightness(60%) saturate(120%);
+}
+
+.Card:hover .Info{
+    width: 250px;
+    height: 160px;
+    background: #4B67AF;
+    color: white;
+}
+
+.arrow{
+    width: 40px;
+    height: 2px;
+    background: white;
+    margin-top: 10px;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.Card:hover .arrow{
+    transform: scaleX(1);
+}
+
+.Auto-section{
+    position: relative; 
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.Auto-section img{
+    width: 100%;
+    display: block;
+}
+
+.Info{
+    position: absolute;
+    background: rgba(110, 151, 212, 0.56);
+    color: rgb(204, 255, 255);
+    padding: 10px;
+    border-radius: 5px;
+    width: 150px;
+    height: 200px;
+    overflow: hidden;
+    white-space: normal;
+
+    transition: all 0.4s ease;
+}
+
+.Info p{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+}
+
+/* Halo */
+.Info:last-child{
+    bottom: 55%;
+    left: 390px;
+}
+
+/* Aleron delantero */
+.Info:nth-child(2){
+    bottom: 15%;
+    left: 110px;
+}
+
+/* Llantas */
+.Info:nth-child(3){
+    top: 58%;
+    right: 110px;
+}
+
+/* Aleron trasero */
+.Info:nth-child(4){
+    bottom: 55%;
+    right: 120px;
+}
+
+.Time{
+    width: 1366px;
+    height: 820px;
+    background: #42C0EA;
+    background: linear-gradient(180deg, rgba(66, 192, 234, 1) 6%, rgba(75, 103, 175, 1) 46%);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.Time div{
+    width: 390px;
+    height: 665px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 100px;
+    margin: 0 auto;
+    background-color: #4B67AF;
+    border: 5px solid #402E7A;
+    transition: 0.5s;
+}
+
+.Time div:hover{
+    transform: scale(1.1);
+    background-color: #5d7fd4;
+    border: 10px solid #464999;
+}
+
+.Time h3{
+    width: 380px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #464999;
+    font-size: 40px;
+    color: rgb(251, 253, 255);
+    font-family: "Lexend", sans-serif;
+}
+
+.Time p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    margin-right: 8px;
+    
+    font-size: 24px;
+    text-align: center;
+    color: aliceblue;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 550;
+}
+
+.Text-1 img{
+    width: 380px;
+    margin-top: 8px;
+}
+
+.Text-2 img{
+    width: 380px;
+    height: 200px;
+    margin-top: 3px;
+}
+
+.Text-3 img{
+    width: 380px;
+    height: 155px;
+    margin-top: 48px;
+}
+
+.Pilot{
+    margin: 0 auto;
+    width: 1366px;
+    height: 720px;
+    background: #464999;
+    background: linear-gradient(180deg, rgba(70, 73, 153, 1) 7%, rgba(64, 46, 122, 1) 51%);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Pilot h2{
+    margin-top: 50px;
+    color: rgb(249, 255, 255);
+    text-align: center;
+    font-size: 68px;
+    font-family: "Lexend", sans-serif;
+}
+
+.Drivers{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.Drivers a{
+    text-decoration: none;
+}
+
+.Driver{
+    position: relative;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.Driver img{
+    width: 450px;
+    height: 450px;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+.Driver:hover img{
+    transform: translateY(-10px); 
+}
+
+.info{
+    width: 445px;
+    height: 100px;
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    background: #464999;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+
+.info h3{
+    color: aliceblue;
+    margin: 0;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 45px;
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+.Driver:hover .info{
+    bottom: 28px;
+    background: #4B67AF;
+}
+
+footer{
+    margin: 0 auto;
+    width: 1366px;
+    height: 305px;
+    background-color: #2B255F;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative;
+
+    flex-direction: column;
+}
+
+.Logo{
+     margin-top: 20px;
+}
+
+.Redes{
+   margin-top: 50px;
+   margin-left: -90px;
+}
+
+.Redes img{
+    margin-left: 110px;
+    cursor: pointer;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.Redes img:hover{
+    transform: scale(1.2); 
+    opacity: 0.8;          
+}
+
+.Redes a{
+    text-decoration: none;
+}
+
+.Race{
+    position: fixed;   
+    right: 0px;       
+    bottom: 20px;      
+    width: 300px;
+    height: 110px;
+
+    background-color: white;
+    padding: 10px 15px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+
+    z-index: 1000;
+    transition: all 0.5s;  
+}
+
+.Race h5{
+    margin-top: -65px;
+    margin-left: 90px;
+    font-size: 15px;
+    color: rgb(33, 31, 137);
+    font-family: "Lexend", sans-serif;
+    font-weight: 750;
+}
+
+.Race p{
+    margin-top: 15px;
+    margin-left: 45px;
+    font-size: 13px;
+    color: rgb(33, 31, 137);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+}
+
+.Race:hover{
+    background-color: rgb(204, 225, 255);
+    color: #1c2b9f;
+    width: 320px;
+    height: 130px;
+}

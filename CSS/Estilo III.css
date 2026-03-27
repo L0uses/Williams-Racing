@@ -1,0 +1,218 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 250px;
+    width: 1366px;
+    background-color: rgb(103, 199, 235);
+    margin: 0 auto;
+}
+
+.Atlassian{
+    margin-left: 50px;
+    margin-top: 80px;
+    margin-right: 90px;
+}
+
+nav{
+   position: relative;
+}
+
+nav a:not(.Person){
+    background-color: rgb(75, 103, 175);
+    border: 2px solid rgb(138, 208, 233);
+    font-size: 20px;
+    padding: 20px 35px;
+    display: inline;
+    margin-right: 8px;
+    margin-left: 8px;
+    text-decoration: none;
+    color: aliceblue;
+    position: relative;
+    bottom: 20px;
+    transition: 0.3s;
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+nav a:not(.Person):hover{
+    background-color: rgb(99, 133, 217);
+    border: 5px solid rgb(187, 232, 248);
+}
+
+.Person img{
+    margin-top: 80px; 
+    margin-left: 50px;
+    transition: 0.3s;
+}
+
+.Person img:hover{
+    transform: scale(1.1); 
+    opacity: 0.8;
+}
+
+body{
+    margin: 0 auto;
+    background-color: rgb(213, 223, 255);
+}
+
+main{
+    background-color: rgb(213, 223, 255);
+}
+
+section{
+    width: 1366px;
+    height: 1545px;
+    background: #4B67AF;
+    background: linear-gradient(180deg, rgba(75, 103, 175, 1) 0%, rgba(70, 73, 153, 1) 22%, rgba(64, 46, 122, 1) 57%);
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+}
+
+.Form{
+    width: 880px;
+    height: 1255px;
+    background-color: white;
+    padding: 25px;
+    position: absolute;
+    margin-top: 160px;
+    margin-left: 225px;
+}
+
+.Form img{
+    width: 500px;
+    height: 120px;
+    margin-top: 70px;
+    margin-left: 155px;
+}
+
+h2{
+    margin-top: 30px;
+    margin-left: 230px;
+    font-family: "Quicksand", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #2a458a;
+}
+
+input{
+width: 80%;
+border: 0;
+background-color: rgb(235, 245, 255);
+padding: 24px 10px;
+outline: 0;
+border-bottom: 2px solid rgb(204, 217, 238);
+margin-left: 100px;
+border: 4px #42C0EA solid;
+border-radius: 10px;
+font-family: "Quicksand", sans-serif;
+font-weight: 600;
+}
+
+input[type="password"]:focus, input[type="email"]:focus{
+outline: 4px solid rgb(0, 8, 255);
+transition: 0.3s;
+position: relative;
+}
+
+.Square{
+    margin-top: 60px;
+}
+
+.Cube{
+    margin-bottom: 40px;
+}
+
+.Cube label{
+    display: block;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.Cube input{
+    margin-top: 0;
+}
+
+input[type="submit"]{
+    background-color: #4B67AF;
+    color: rgb(247, 253, 255);
+    width: 35%;
+    font-weight: 700;
+    transition: .3s;
+    border-bottom: 4px solid rgb(77, 64, 176);
+    font-family: "Quicksand", sans-serif;
+    font-size: 24px;
+    border-radius: 15px;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    margin-left: 280px;
+    margin-top: 50px;
+}
+
+input[type="submit"]:hover{
+    background-color: #2a458a;
+}
+
+label{
+    margin-left: 100px;
+    font-family: "Quicksand", sans-serif;
+    color: #1b3c91;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.nombre{
+    border-bottom: 5PX solid #42C0EA;
+    outline: none;
+    background-color: white;
+    width: 40%;
+    margin-left: 240px;
+    margin-bottom: 10px;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    border-radius: 0%;
+    font-size: 24px;
+    text-align: center;
+}
+
+.Gender{
+    display: flex;                
+    align-items: center;          
+    margin-bottom: 25px;          
+    margin-right: 50px;
+    margin-top: 60px;
+    position: relative;
+}
+
+h3{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #1b3c91;
+    margin-bottom: 50px;
+    margin-left: 100px;
+    position: absolute;
+    font-size: 26px;
+}
+
+.Gender label{
+    margin-top: 90px;
+    font-size: 18px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    margin-right: -80px;
+}
+
+input[type="radio"]{
+    accent-color: #42C0EA;
+    transform: scale(2.5);
+    margin-top: 85px;
+}

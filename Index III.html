@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to the Family</title>
+
+    <link rel="stylesheet" href="CSS/Estilo III.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Lexend:wght@100..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    
+    <header>
+<nav>
+    <img src="Images/Logo.png" alt="Atlassian" width="350px" class="Atlassian">
+
+    <a href="index.html" target="_blank">The home</a>
+    <a href="Index I.html" target="_blank">Alex Albon</a>
+    <a href="Index II.html" target="_blank">Carlos Sainz</a>
+
+    <a href="Index III.html" class="Person">
+    <img src="Images/Sesion.png" alt="Person" height="80px">
+    </a>
+</nav>
+</header>
+
+
+<section>
+<div class="Form">
+    <img src="Images/Form.png" alt="">
+    <h2>Welcome to the Family!</h2>
+    <form action="envia.php" method="post"></form>
+
+    <input type="text" name="nombre" class="nombre"> <br><br>
+
+<div class="Square">
+
+<div class="Cube">
+    <label for="email">Email Address*:</label>
+    <input type="email" name="email" id="email" required> <br><br>
+</div>
+<div class="Cube">
+    <label for="correo">Password*:</label>
+    <input type="password" name="pass" id="pass" required> <br><br>
+</div>
+</div>
+    
+    <div class="Gender">
+
+            <h3>Gender</h3>
+            <label for="masc">Men</label> <!-- Elegir una de varias opciones -->
+            <input type="radio" name="gender" id="masc"> <br>
+            <label for="feme">Female</label> 
+            <input type="radio" name="gender" id="feme"> <br>
+            <label for="nobi">Non binary</label> 
+            <input type="radio" name="gender" id="nobi"> <br><br>
+    </div>
+
+    <input type="submit" value="Continue">
+</div>
+</section>
+
+</body>
+
+</html>

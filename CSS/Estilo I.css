@@ -1,0 +1,316 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 250px;
+    width: 1366px;
+    background-color: rgb(103, 199, 235);
+    margin: 0 auto;
+}
+
+.Atlassian{
+    margin-left: 50px;
+    margin-top: 80px;
+    margin-right: 90px;
+}
+
+nav{
+   position: relative;
+}
+
+nav a:not(.Person){
+    background-color: rgb(75, 103, 175);
+    border: 2px solid rgb(138, 208, 233);
+    font-size: 20px;
+    padding: 20px 35px;
+    display: inline;
+    margin-right: 8px;
+    margin-left: 8px;
+    text-decoration: none;
+    color: aliceblue;
+    position: relative;
+    bottom: 20px;
+    transition: 0.3s;
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+nav a:not(.Person):hover{
+    background-color: rgb(99, 133, 217);
+    border: 5px solid rgb(187, 232, 248);
+}
+
+.Person img{
+    margin-top: 80px; 
+    margin-left: 50px;
+    transition: 0.3s;
+}
+
+.Person img:hover{
+    transform: scale(1.1); 
+    opacity: 0.8;
+}
+
+body{
+    margin: 0 auto;
+    background-color: rgb(213, 223, 255);
+}
+
+main{
+    background-color: rgb(213, 223, 255);
+}
+
+.Race{
+    position: fixed;   
+    right: 0px;       
+    bottom: 20px;      
+    width: 300px;
+    height: 110px;
+
+    background-color: white;
+    padding: 10px 15px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+
+    z-index: 1000;
+    transition: all 0.5s;  
+}
+
+.Race h5{
+    margin-top: -65px;
+    margin-left: 90px;
+    font-size: 15px;
+    color: rgb(33, 31, 137);
+    font-family: "Lexend", sans-serif;
+    font-weight: 750;
+}
+
+.Race p{
+    margin-top: 15px;
+    margin-left: 45px;
+    font-size: 13px;
+    color: rgb(33, 31, 137);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+}
+
+.Race:hover{
+    background-color: rgb(204, 225, 255);
+    color: #1c2b9f;
+    width: 320px;
+    height: 130px;
+}
+
+.Alex{
+    width: 1366px;
+    height: 750px;
+    background: #486CB4;
+    background: linear-gradient(180deg, rgba(72, 108, 180, 1) 14%, rgba(67, 83, 164, 1) 68%);
+    margin: 0 auto;
+    display: flex;
+}
+
+.Foto img{
+    margin-top: 85px;
+    margin-left: 80px;
+    border-left: 6px solid aliceblue;
+    border-top: 6px solid aliceblue;
+    border-bottom: 6px solid aliceblue;
+}
+
+.Info{
+    width: 665px;
+    height: 561px;
+    background: #3F3583;
+    background: linear-gradient(158deg, rgba(63, 53, 131, 1) 44%, rgba(67, 83, 164, 1) 78%);
+    margin-top: 85px;
+    border-right: 6px solid aliceblue;
+    border-top: 6px solid aliceblue;
+    border-bottom: 6px solid aliceblue;
+    text-align: center;
+    color: azure;
+}
+
+.Info h3, p{
+    margin-top: 70px;
+}
+
+.Info h3{
+    font-size: 44px;
+    font-family: "Lexend", sans-serif;
+}
+
+.Info p{
+    font-size: 22px;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.Tab
+{
+    width: 1366px;
+    height: 800px;
+    background-color: #4353A4;
+    margin: 0 auto;
+}
+
+table{
+    border-collapse: collapse;
+    text-align: center;
+    width: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: 130px;
+}
+
+td, th{
+    border: 0;
+    padding: 8px;
+    border: 2px solid rgb(15, 61, 117);
+    color: #262f75;
+    font-size: 30px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+}
+
+tr:nth-child(even) {
+background-color: #dbdae8;
+}
+
+tr{
+    background-color: white;
+    transition: all 0.3s;
+}
+
+tr:nth-child(8){
+    background-color: #578fd8;
+    transition: all 0.3s;
+}
+
+.Albon td{
+    color: rgb(247, 252, 255);
+    font-weight: 600;
+}
+
+.Albon:hover{
+    background-color: rgb(199, 140, 181);
+    transform: translate(0px, -8px);
+}
+
+tr:hover{
+    transform: translate(0px, -5px);
+}
+
+th{
+    background-color: #2AC3EA;
+    color: aliceblue;
+    font-size: 40px;
+    font-family: "Lexend", sans-serif;
+}
+
+caption{
+    color: white;
+    font-family: "Lexend", sans-serif;
+    margin-bottom: 50px;
+    font-size: 46px;
+    font-weight: 600;
+}
+
+.Catalog{
+    width: 1366px;
+    height: 700px;
+    margin: 0 auto;
+    background: #4353A4;
+    background: linear-gradient(180deg, rgba(67, 83, 164, 1) 20%, rgba(63, 53, 131, 1) 62%);
+
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.Product{
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    margin: 15px;
+    border-radius: 2px;
+    border: 3px #1c235b solid;
+
+    position: relative;
+    overflow: hidden;
+
+    margin: 1.66%;
+}
+
+.Price{
+    width: 300px;
+    height: 300px;
+    background-color: #486CB4;
+    position: absolute;
+    top: 230px;
+    padding: 15px;
+
+    transition: .5s;
+}
+
+.Price:hover{
+    top: 50px;
+    background-color: rgb(152, 167, 227);
+}
+
+.Price h3, h4, h5{
+    margin-left: 10px;
+    margin-right: 20px;
+    margin-top: 5px;
+    font-family: "Lexend", sans-serif;
+    color: aliceblue;
+    text-align: center;
+}
+
+.Price p{
+    font-family: "Quicksand", sans-serif;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+}
+
+footer{
+    margin: 0 auto;
+    width: 1366px;
+    height: 305px;
+    background-color: #2B255F;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative;
+
+    flex-direction: column;
+}
+
+.Logo{
+     margin-top: 20px;
+}
+
+.Redes{
+   margin-top: 50px;
+   margin-left: -90px;
+}
+
+.Redes img{
+    margin-left: 110px;
+    cursor: pointer;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.Redes img:hover{
+    transform: scale(1.2); 
+    opacity: 0.8;          
+}
+
+.Redes a{
+    text-decoration: none;
+}
